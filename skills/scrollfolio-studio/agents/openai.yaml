@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scrollfolio Studio"
+  short_description: "Build a video portfolio with mobile-safe scroll frames"
+  default_prompt: "Use $scrollfolio-studio to build a personal scrollytelling portfolio from my public project facts and owned media."

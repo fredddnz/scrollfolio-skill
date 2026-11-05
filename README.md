@@ -1,0 +1,76 @@
+# Scrollfolio Studio
+
+An agent skill and a working static starter for a character-led, video-scrolling portfolio.
+
+Built from the media and delivery lessons behind [Frederick's AI Studio](https://frederick-zheng-ai-studio.zhengfucheng0506.chatgpt.site/?v=9.4#home). This is an independently styled, reusable starter—not a redistribution of that site's third-party visual engines or personal assets.
+
+![Fictional starter preview with the original CSS example character](docs/starter-preview.png)
+
+## What you get
+
+- A cursor-responsive example character; bring your own character/video when ready.
+- A story that advances with scroll and reverses when scrolling back.
+- Three configurable project folders with a question, contribution, visual flow and limitation.
+- A phone frame-atlas path that does not require the main video to play or decode.
+- Native paused-video seeking on desktop, including a same-origin fallback for hosts with no usable seek range.
+- Reduced motion, keyboard dialogs, static reading, optional CV/contact links and explicit media recovery.
+- Tested local scripts for scaffolding and bounded FFmpeg/Pillow frame extraction.
+
+No runtime dependencies, API keys, paid model calls, analytics or backend. The original CSS example is fictional. No personal avatar, video, CV or research figure is bundled.
+
+## Try the starter
+
+Python 3.10+ and a recent browser are enough for the basic site:
+
+```sh
+git clone https://github.com/fredddnz/scrollfolio-skill.git
+cd scrollfolio-skill
+python skills/scrollfolio-studio/scripts/scaffold.py --output ../my-scrollfolio
+python -m http.server 8000 --bind 127.0.0.1 --directory ../my-scrollfolio
+```
+
+Open `http://127.0.0.1:8000`. Serve only the generated folder. Edit its `profile.json`; replace fictional examples with verified public content. Scaffolding refuses a non-empty destination and does not discover or copy your CV.
+
+## Use it as a skill
+
+The installable folder is [`skills/scrollfolio-studio`](skills/scrollfolio-studio). Copy that entire folder to your tool's supported skills directory, checking first that you will not overwrite an existing skill. Codex's local skill directory is commonly `~/.codex/skills`; follow your own installation's configuration.
+
+Then try:
+
+> Use $scrollfolio-studio to create a portfolio in a new local folder. Keep a white background. Use my supplied character clips and public project facts. Give me project evidence panels and a mobile-safe scroll story. Show the result before any deployment.
+
+Or load [`SKILL.md`](skills/scrollfolio-studio/SKILL.md) by its path in your existing agent. Using the skill does not grant permission to upload media, buy generation credits or publish.
+
+## Add a real story clip
+
+Use local FFmpeg and Pillow for extraction. These are build-time tools; the website needs neither Python nor Pillow when hosted.
+
+```sh
+python skills/scrollfolio-studio/scripts/build_frames.py \
+  --input /path/to/your-owned-main.mp4 \
+  --output ../my-scrollfolio/assets/story-frames \
+  --ffmpeg /path/to/ffmpeg
+```
+
+Configure `media.main`, `media.intro`, `media.outro`, `media.poster` with site-relative files and `media.frames` with `assets/story-frames/manifest.json`. With a manifest, narrow/coarse-pointer devices load the image path before assigning main/outro video sources. Desktop keeps video. Bookends may autoplay muted; the main video never autoplays.
+
+Defaults: 24fps, 704×396 frames, eight frames per sheet, a maximum of 1,440 decoded frames per extraction. The helper keeps one sheet at a time in Python and refuses to overwrite an existing output. Tune size/fps and the explicit frame limit for your media. FFmpeg network protocols are disabled. Read the [media brief](skills/scrollfolio-studio/references/media-brief.md) and [architecture notes](skills/scrollfolio-studio/references/architecture.md).
+
+## Check it
+
+```sh
+node --test tests/*.test.mjs
+python -m unittest discover -s tests -v
+```
+
+Node 20+ supports these tests. Python extraction integration tests require Pillow and a local FFmpeg, supplied via `SCROLLFOLIO_TEST_FFMPEG` or PATH; they report a skip when it is unavailable. Test inputs are fictional or generated patterns, not real resumes/research data.
+
+The personal V9.4 site was confirmed by its owner on iPhone Safari and Chrome. That feedback is not a device certification for every website generated from this starter. The starter still needs visual review with your own clips and a physical-phone check. See [TESTING.md](TESTING.md) for the recorded validation scope.
+
+## License and contributions
+
+Original code and instructions: [MIT](LICENSE). The personal showcase has separate assets/terms. No React Bits component, port, tool export or template is included; see [redistribution boundaries](skills/scrollfolio-studio/references/redistribution.md).
+
+Useful contributions include reproducible mobile failures, smaller media pipelines, accessible project evidence and clearer handover examples. Please use fictional inputs and preserve third-party attribution. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Created by Fucheng (Frederick) Zheng with AI-assisted implementation. Direction, review and real-device feedback were human-led. The commit history records actual development work; no benchmark, hiring outcome or production AI deployment is implied.

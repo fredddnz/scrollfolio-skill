@@ -1,0 +1,14 @@
+{
+  "example": true,
+  "name": "Alex.",
+  "headline": "Ideas into useful workflows.",
+  "summary": "A fictional starter. Replace these examples with your own work, contribution and evidence.",
+  "tagline": "Integration · Automation · Delivery",
+  "links": {"cv": null, "contact": null},
+  "media": {"intro": null, "main": null, "outro": null, "poster": null, "frames": null, "duration": 16, "gaze": {}},
+  "projects": [
+    {"id":"workflow","title":"Workflow Studio","category":"CONNECT","evidence":"Example workflow","question":"How could a task move from an input to a checked handover?","contribution":"Replace this fictional example with what you actually built and decided.","steps":["Input","Model","Tools","Human review"],"limitation":"Illustration only. This is not an execution trace.","url":null},
+    {"id":"model","title":"Model Lab","category":"LEARN","evidence":"Example overview","question":"What changes when you look behind an API?","contribution":"Describe your own training or evaluation work and credit the upstream foundation.","steps":["Data","Train","Evaluate","Review"],"limitation":"No training result, checkpoint or benchmark is claimed in this starter.","url":null},
+    {"id":"vision","title":"Vision Notebook","category":"OBSERVE","evidence":"Example case","question":"When should a detection be kept or replaced?","contribution":"Add a figure you can publish, the source, your role and a meaningful failure.","steps":["Frame","Detect","Repair","Inspect"],"limitation":"No image, dataset or experiment from another person's portfolio is bundled.","url":null}
+  ]
+}

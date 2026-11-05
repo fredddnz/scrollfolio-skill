@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="A personal portfolio built with Scrollfolio Studio"><title>Scrollfolio Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+ <a class="skip" href="#work">Skip to the projects</a>
+ <header><a id="brand" href="#home">Studio.</a><nav><a href="#work">The work</a><a id="cv-link" hidden>CV ↓</a><a href="#contact">Contact ↗</a></nav></header>
+ <main>
+  <div id="story-space" aria-label="Scroll forward and backward through the story"></div>
+  <section id="stage" aria-label="Portfolio story" data-mode="intro">
+   <div class="media-plane" aria-hidden="true">
+    <img id="poster" hidden alt="">
+    <video id="intro" muted playsinline preload="auto" loop tabindex="-1"></video>
+    <video id="main-video" muted playsinline preload="auto" tabindex="-1"></video>
+    <video id="outro" muted playsinline preload="auto" loop tabindex="-1"></video>
+    <canvas id="story-frames" width="704" height="396"></canvas>
+    <div id="placeholder"><div class="avatar"><i class="hair"></i><div class="face"><span class="eye"></span><span class="eye"></span><i class="mouth"></i></div><div class="shirt"><b>YOUR<br>STORY</b></div></div><span class="placeholder-note">Example character · add your own clips</span></div>
+   </div>
+   <div class="story-copy"><p class="eyebrow" id="chapter">OPEN STUDIO</p><p id="example" class="example" hidden>Fictional starter content</p><h1 id="name"></h1><p id="headline" class="headline"></p><p id="summary" class="summary"></p><div id="hero-shortcuts"></div><a id="explore" class="button" href="#work">Explore the work ↗</a></div>
+   <div class="story-footer"><span id="clock">00:00 / 00:16</span><span id="hint">Move the cursor · Scroll to explore ↓</span><button id="motion" type="button" aria-pressed="true">Motion on</button></div>
+   <aside id="notice" hidden><button id="dismiss" aria-label="Dismiss animation notice">×</button><span id="notice-message"></span><button id="retry">Retry animation</button></aside>
+  </section>
+  <section id="work" class="reading"><p class="eyebrow">THE PROJECT FILES</p><h2>Open the work.<br><em>See the workings.</em></h2><p class="reading-intro">The question, your contribution, and the checks behind it.</p><div id="folders" class="folders"></div></section>
+  <section id="contact" class="reading contact"><p class="eyebrow">NEXT CONVERSATION</p><h2>Bring a useful<br><em>question.</em></h2><p id="contact-copy">Add a public contact link in profile.json.</p><a id="contact-link" class="button" hidden>Let's talk ↗</a><a href="#home" class="home-link">Back to the introduction ↑</a></section>
+ </main>
+ <dialog id="project-dialog" aria-labelledby="project-title"><div class="dialog-head"><span>PROJECT FILE</span><button id="close-project" aria-label="Close project">Close ×</button></div><article id="project-content"></article></dialog>
+ <noscript><p class="noscript">JavaScript powers the interactive starter. Enable it to read profile.json and the project examples.</p></noscript>
+ <script type="module" src="app.mjs"></script>
+</body></html>
