@@ -1,0 +1,49 @@
+{
+  "kind": "Original geometry-based tutorial example, not Frederick media or a live AI workflow",
+  "seconds": 30,
+  "fps": 24,
+  "frames": 720,
+  "width": 1080,
+  "height": 1350,
+  "audio": false,
+  "bytes": 671224,
+  "sha256": "350f25440717b76faaec9f93b84286f97e4d1f4f4c3541e05d2683acc60c5dc0",
+  "stages": [
+    {
+      "start": 0,
+      "end": 2,
+      "label": "WORK"
+    },
+    {
+      "start": 2,
+      "end": 5,
+      "label": "STEP IN"
+    },
+    {
+      "start": 5,
+      "end": 9,
+      "label": "TRACE"
+    },
+    {
+      "start": 9,
+      "end": 15,
+      "label": "CHOOSE"
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "label": "FIX"
+    },
+    {
+      "start": 20,
+      "end": 25,
+      "label": "HANDOVER"
+    },
+    {
+      "start": 25,
+      "end": 30,
+      "label": "YOUR TEAM"
+    }
+  ],
+  "method": "SVG to PNG via Sharp; streamed serially into FFmpeg H.264; silence enforced with -an"
+}

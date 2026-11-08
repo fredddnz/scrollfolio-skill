@@ -7,6 +7,7 @@ node_modules/
 .private/
 demo-site/
 *.mp4
+!examples/silent-film/sample/film.mp4
 *.mov
 *.webp
 *.pdf
@@ -15,3 +16,4 @@ demo-site/
 *.skill
 .DS_Store
 Thumbs.db
+examples/silent-film/output*/

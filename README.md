@@ -1,10 +1,26 @@
-# Scrollfolio Studio
+# Scrollfolio Studio — Portfolio & Silent Film Tutorials
 
-An agent skill and a working static starter for a character-led, video-scrolling portfolio.
+Build an AI-assisted, character-led portfolio and a silent workflow film. Includes detailed English/Chinese tutorials, a working static website starter, an original film renderer and a reusable agent skill.
+
+**[Start learning](docs/tutorials/README.md)** · **[中文教程](docs/tutorials/README.zh.md)** · [Download v0.2.0 ZIP](https://github.com/fredddnz/scrollfolio-skill/archive/refs/tags/v0.2.0.zip) · [Releases](https://github.com/fredddnz/scrollfolio-skill/releases)
 
 Built from the media and delivery lessons behind [Frederick's AI Studio](https://frederick-zheng-ai-studio.zhengfucheng0506.chatgpt.site/?v=9.4#home). This is an independently styled, reusable starter—not a redistribution of that site's third-party visual engines or personal assets.
 
 ![Fictional starter preview with the original CSS example character](docs/starter-preview.png)
+
+## Learn the complete process
+
+| Tutorial | What it teaches |
+|---|---|
+| [Website — English](docs/tutorials/website.en.md) / [中文](docs/tutorials/website.zh.md) | Intent → character media → cursor and reversible scroll → evidence folders → iPhone frame path → public-copy checks |
+| [Silent film — English](docs/tutorials/film.en.md) / [中文](docs/tutorials/film.zh.md) | Recruiting goal → seven shots → whitebox → manual motion anchors → short copy and diagrams → actual encoded checks |
+| [Prompt recipes](docs/tutorials/prompts.md) | Clarify scope, inspect clips, guide causal movement, debug and hand over |
+| [Review checklist](docs/tutorials/checklist.md) | Separate visible behavior, true project evidence, owner acceptance and publication |
+| [Run the sample film](examples/silent-film/README.md) | Render an original vector-character, 30-second silent MP4 using Node/Sharp/FFmpeg |
+
+![Original geometry-based teaching film: six moments from the workflow](examples/silent-film/sample/contact.png)
+
+The guides explain real mistakes: a character vanishing on scroll, iPhone frames not appearing, overlapping effects, too much text and disconnected character/diagram motion. The downloadable sample is generic teaching material; it does not redistribute the personal showcase's character clips or research/customer data. You can [watch the generated practice film](examples/silent-film/sample/film.mp4) before editing the source.
 
 ## What you get
 

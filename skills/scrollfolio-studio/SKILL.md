@@ -46,3 +46,7 @@ Serve the generated directory over local HTTP. Follow [architecture and checks](
 Separate desktop viewport checks from physical-phone verification. Record the actual device/browser and user feedback when available. Do not claim a full device matrix or FPS that was not measured.
 
 Before sharing, inspect every output file and link for private materials and third-party rights. Read [redistribution boundaries](references/redistribution.md) before adding external visual engines. The starter contains no React Bits code, personal avatar, CV, research figure, analytics, API key or deployment identity.
+
+## Learn the process or prepare a companion film
+
+Read [the learning path](references/learning-path.md) for detailed English/Chinese website and silent-film tutorials. The installed skill still bundles the website starter; the optional film renderer lives in the full public repository. Do not assume that renderer exists beside an installed skill. Use only owned media and truthful examples; generating clips, buying credits and publication need the user's actual authorization.
