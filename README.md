@@ -1,10 +1,13 @@
-# Scrollfolio Studio — Portfolio & Silent Film Tutorials
+# Scrollfolio Studio
 
-Build an AI-assisted, character-led portfolio and a silent workflow film. Includes detailed English/Chinese tutorials, a working static website starter, an original film renderer and a reusable agent skill.
+**Turn a video into a scroll-driven portfolio.** Visitors can move the story forwards and backwards, pause on a project or switch motion off. The starter includes a separate 30-second silent film you can render yourself.
 
-**[Start learning](docs/tutorials/README.md)** · **[中文教程](docs/tutorials/README.zh.md)** · [Download v0.2.0 ZIP](https://github.com/fredddnz/scrollfolio-skill/archive/refs/tags/v0.2.0.zip) · [Releases](https://github.com/fredddnz/scrollfolio-skill/releases)
+**[Watch the sample film](examples/silent-film/sample/film.mp4)** · [English tutorials](docs/tutorials/README.md) · [中文教程](docs/tutorials/README.zh.md) · [Download v0.2.0 ZIP](https://github.com/fredddnz/scrollfolio-skill/archive/refs/tags/v0.2.0.zip) · [Releases](https://github.com/fredddnz/scrollfolio-skill/releases)
 
-Built from the media and delivery lessons behind [Frederick's AI Studio](https://frederick-zheng-ai-studio.zhengfucheng0506.chatgpt.site/?v=9.4#home). This is an independently styled, reusable starter—not a redistribution of that site's third-party visual engines or personal assets.
+**My role** · [Fucheng Zheng](https://github.com/fredddnz) · Developer tools  
+I directed and reviewed the AI-assisted build, turning lessons from [my portfolio](https://frederick-studio.zhengfucheng0506.chatgpt.site/) into a reusable starter, Python and FFmpeg tools and bilingual guides. The starter has its own character and assets.
+
+**A release decision.** A trial exposed a missing first frame and an incorrect endpoint at 48 fps. I added both cases to the release checks. [Version 0.2.0](TESTING.md) passed 28 Node.js tests and 10 Python tests.
 
 ![Fictional starter preview with the original CSS example character](docs/starter-preview.png)
 
@@ -89,4 +92,4 @@ Original code and instructions: [MIT](LICENSE). The personal showcase has separa
 
 Useful contributions include reproducible mobile failures, smaller media pipelines, accessible project evidence and clearer handover examples. Please use fictional inputs and preserve third-party attribution. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Created by Fucheng (Frederick) Zheng with AI-assisted implementation. Direction, review and real-device feedback were human-led. The commit history records actual development work; no benchmark, hiring outcome or production AI deployment is implied.
+Real-device feedback informed the design. The release checks cover the toolkit and sample media.
